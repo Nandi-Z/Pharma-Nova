@@ -1,0 +1,9 @@
+
+{
+  "name": "Pharma-Nova",
+  "description": "A high-fidelity AI-powered healthcare assistant prototype for symptom analysis, medical image interpretation, and real-time wellness consultation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
